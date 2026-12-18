@@ -1889,6 +1889,84 @@ button:disabled {
   transform: translateY(0);
 }
 
+/* ---------- Developer credit sign ---------- */
+.dev-sign {
+  position: absolute;
+  left: 18px;
+  bottom: 16px;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 6px 15px 6px 6px;
+  border-radius: 999px;
+  background: rgba(6, 12, 28, 0.72);
+  border: 1px solid rgba(0, 229, 255, 0.26);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(8px);
+  pointer-events: none;
+  animation: dev-sign-in 0.7s ease-out both;
+}
+
+.dev-sign-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 12%;
+  border: 1px solid rgba(0, 229, 255, 0.5);
+  box-shadow: 0 0 10px rgba(0, 229, 255, 0.3);
+}
+
+.dev-sign-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.dev-sign-text small {
+  font-size: 8.5px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.dev-sign-text strong {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--text);
+}
+
+@keyframes dev-sign-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 720px) {
+  .dev-sign {
+    left: 12px;
+    bottom: 10px;
+    padding: 5px 12px 5px 5px;
+  }
+
+  .dev-sign-avatar {
+    width: 26px;
+    height: 26px;
+  }
+
+  .dev-sign-text strong {
+    font-size: 11px;
+  }
+}
+
 /* ---------- Tutorial overlay ---------- */
 .tutorial-overlay {
   z-index: 400;

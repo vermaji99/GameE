@@ -240,6 +240,18 @@ export function MainMenu() {
           </button>
         </div>
       </div>
+
+      <div className="dev-sign">
+        <img
+          src={UI_ASSETS.credits.developerAvatar}
+          alt="Shubham Verma"
+          className="dev-sign-avatar"
+        />
+        <span className="dev-sign-text">
+          <small>Developed by</small>
+          <strong>Shubham Verma</strong>
+        </span>
+      </div>
     </div>
   );
 }

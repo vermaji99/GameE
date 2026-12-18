@@ -34,6 +34,9 @@ export const UI_ASSETS = {
     victoryCrest: '/assets/ui/badges/badge-victory-crest.svg',
     defeatCore: '/assets/ui/badges/badge-defeat-core.svg',
   },
+  credits: {
+    developerAvatar: '/assets/ui/credits/dev-shubham-verma.png',
+  },
 } as const;
 
 export const REGION_EMBLEMS: string[] = [
