@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="grad-r6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#76ff03"/>
+      <stop offset="100%" stop-color="#ff007f"/>
+    </linearGradient>
+    <radialGradient id="bg-r6" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#76ff03" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#070d1f" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#030612" stop-opacity="0.98"/>
+    </radialGradient>
+    <filter id="glow-r6" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <polygon points="64,6 106,22 122,64 106,106 64,122 22,106 6,64 22,22" fill="url(#bg-r6)" stroke="url(#grad-r6)" stroke-width="2.5" filter="url(#glow-r6)"/><polygon points="64,13 101,27 115,64 101,101 64,115 27,101 13,64 27,27" fill="none" stroke="#76ff03" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="6 4"/>
+  
+    <g stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.5">
+      <line x1="64" y1="2" x2="64" y2="9"/>
+      <line x1="64" y1="119" x2="64" y2="126"/>
+      <line x1="2" y1="64" x2="9" y2="64"/>
+      <line x1="119" y1="64" x2="126" y2="64"/>
+    </g>
+  <g filter="url(#glow-r6)">
+    
+      <!-- Bioluminescent Xeno Lotus -->
+      <path d="M64 24 C75 40 75 58 64 74 C53 58 53 40 64 24 Z" fill="#76ff03" fill-opacity="0.32" stroke="#76ff03" stroke-width="2"/>
+      <path d="M32 46 C48 44 60 54 64 74 C46 72 34 62 32 46 Z" fill="#ff007f" fill-opacity="0.28" stroke="#ff007f" stroke-width="2"/>
+      <path d="M96 46 C80 44 68 54 64 74 C82 72 94 62 96 46 Z" fill="#ff007f" fill-opacity="0.28" stroke="#ff007f" stroke-width="2"/>
+      <path d="M40 84 C52 74 60 72 64 74 C58 88 48 92 40 84 Z" fill="#76ff03" fill-opacity="0.25" stroke="#b5ff4d" stroke-width="1.6"/>
+      <path d="M88 84 C76 74 68 72 64 74 C70 88 80 92 88 84 Z" fill="#76ff03" fill-opacity="0.25" stroke="#b5ff4d" stroke-width="1.6"/>
+      <circle cx="64" cy="64" r="6" fill="#ff007f" stroke="#ffffff" stroke-width="1.5"/>
+      <circle cx="48" cy="34" r="2.2" fill="#76ff03"/>
+      <circle cx="80" cy="34" r="2.2" fill="#76ff03"/>
+    
+  </g>
+</svg>

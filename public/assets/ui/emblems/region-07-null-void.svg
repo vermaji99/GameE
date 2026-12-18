@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="grad-r7" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9d4edd"/>
+      <stop offset="100%" stop-color="#ff006e"/>
+    </linearGradient>
+    <radialGradient id="bg-r7" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#9d4edd" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#070d1f" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#030612" stop-opacity="0.98"/>
+    </radialGradient>
+    <filter id="glow-r7" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <polygon points="64,6 106,22 122,64 106,106 64,122 22,106 6,64 22,22" fill="url(#bg-r7)" stroke="url(#grad-r7)" stroke-width="2.5" filter="url(#glow-r7)"/><polygon points="64,13 101,27 115,64 101,101 64,115 27,101 13,64 27,27" fill="none" stroke="#9d4edd" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="6 4"/>
+  
+    <g stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.5">
+      <line x1="64" y1="2" x2="64" y2="9"/>
+      <line x1="64" y1="119" x2="64" y2="126"/>
+      <line x1="2" y1="64" x2="9" y2="64"/>
+      <line x1="119" y1="64" x2="126" y2="64"/>
+    </g>
+  <g filter="url(#glow-r7)">
+    
+      <!-- Dark Matter Containment Ring -->
+      <circle cx="64" cy="64" r="28" fill="none" stroke="#9d4edd" stroke-width="2.5" stroke-dasharray="14 6"/>
+      <circle cx="64" cy="64" r="19" fill="#04000a" stroke="#ff006e" stroke-width="2"/>
+      <polygon points="64,30 70,44 58,44" fill="#e0aaff"/>
+      <polygon points="64,98 70,84 58,84" fill="#e0aaff"/>
+      <polygon points="30,64 44,58 44,70" fill="#ff006e"/>
+      <polygon points="98,64 84,58 84,70" fill="#ff006e"/>
+      <ellipse cx="64" cy="64" rx="10" ry="5" fill="#ff006e" fill-opacity="0.7" stroke="#ffffff" stroke-width="1.2"/>
+    
+  </g>
+</svg>

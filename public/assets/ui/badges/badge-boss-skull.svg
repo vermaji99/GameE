@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="grad-b1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff2a6d"/>
+      <stop offset="100%" stop-color="#ffd700"/>
+    </linearGradient>
+    <radialGradient id="bg-b1" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#ff2a6d" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#070d1f" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#030612" stop-opacity="0.98"/>
+    </radialGradient>
+    <filter id="glow-b1" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <circle cx="64" cy="64" r="56" fill="url(#bg-b1)" stroke="url(#grad-b1)" stroke-width="2.8" filter="url(#glow-b1)"/><circle cx="64" cy="64" r="49" fill="none" stroke="#ff2a6d" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="5 5"/>
+  
+    <g stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.5">
+      <line x1="64" y1="2" x2="64" y2="9"/>
+      <line x1="64" y1="119" x2="64" y2="126"/>
+      <line x1="2" y1="64" x2="9" y2="64"/>
+      <line x1="119" y1="64" x2="126" y2="64"/>
+    </g>
+  <g filter="url(#glow-b1)">
+    
+      <!-- Cybernetic Boss Threat Skull -->
+      <path d="M40 58 C40 38 88 38 88 58 L84 76 L74 84 L74 94 L54 94 L54 84 L44 76 Z" fill="#ff2a6d" fill-opacity="0.22" stroke="#ff2a6d" stroke-width="2.4"/>
+      <polygon points="48,58 59,56 57,66 49,65" fill="#ffd700"/>
+      <polygon points="80,58 69,56 71,66 79,65" fill="#ffd700"/>
+      <polygon points="64,67 68,75 60,75" fill="#ff2a6d"/>
+      <line x1="58" y1="84" x2="58" y2="94" stroke="#ffd700" stroke-width="2"/>
+      <line x1="64" y1="84" x2="64" y2="94" stroke="#ffd700" stroke-width="2"/>
+      <line x1="70" y1="84" x2="70" y2="94" stroke="#ffd700" stroke-width="2"/>
+      <path d="M28 48 L40 52 M100 48 L88 52" stroke="#ffd700" stroke-width="2" stroke-linecap="round"/>
+    
+  </g>
+</svg>

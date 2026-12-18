@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="grad-b4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#00f5d4"/>
+    </linearGradient>
+    <radialGradient id="bg-b4" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#070d1f" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#030612" stop-opacity="0.98"/>
+    </radialGradient>
+    <filter id="glow-b4" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <polygon points="64,6 106,22 122,64 106,106 64,122 22,106 6,64 22,22" fill="url(#bg-b4)" stroke="url(#grad-b4)" stroke-width="2.5" filter="url(#glow-b4)"/><polygon points="64,13 101,27 115,64 101,101 64,115 27,101 13,64 27,27" fill="none" stroke="#00e5ff" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="6 4"/>
+  
+    <g stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.5">
+      <line x1="64" y1="2" x2="64" y2="9"/>
+      <line x1="64" y1="119" x2="64" y2="126"/>
+      <line x1="2" y1="64" x2="9" y2="64"/>
+      <line x1="119" y1="64" x2="126" y2="64"/>
+    </g>
+  <g filter="url(#glow-b4)">
+    
+      <!-- Story Campaign Star-Map Compass -->
+      <circle cx="64" cy="64" r="24" fill="none" stroke="#00e5ff" stroke-width="2" stroke-dasharray="10 4"/>
+      <polygon points="64,26 72,56 102,64 72,72 64,102 56,72 26,64 56,56" fill="#00e5ff" fill-opacity="0.28" stroke="#00f5d4" stroke-width="2"/>
+      <circle cx="64" cy="64" r="6" fill="#ffffff"/>
+    
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="grad-b5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9d4edd"/>
+      <stop offset="100%" stop-color="#ff2a6d"/>
+    </linearGradient>
+    <radialGradient id="bg-b5" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#9d4edd" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#070d1f" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#030612" stop-opacity="0.98"/>
+    </radialGradient>
+    <filter id="glow-b5" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <polygon points="64,6 106,22 122,64 106,106 64,122 22,106 6,64 22,22" fill="url(#bg-b5)" stroke="url(#grad-b5)" stroke-width="2.5" filter="url(#glow-b5)"/><polygon points="64,13 101,27 115,64 101,101 64,115 27,101 13,64 27,27" fill="none" stroke="#9d4edd" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="6 4"/>
+  
+    <g stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.5">
+      <line x1="64" y1="2" x2="64" y2="9"/>
+      <line x1="64" y1="119" x2="64" y2="126"/>
+      <line x1="2" y1="64" x2="9" y2="64"/>
+      <line x1="119" y1="64" x2="126" y2="64"/>
+    </g>
+  <g filter="url(#glow-b5)">
+    
+      <!-- Endless Cybernetic Infinity Vortex -->
+      <path d="M44 64 C44 48 60 48 64 64 C68 80 84 80 84 64 C84 48 68 48 64 64 C60 80 44 80 44 64 Z" fill="none" stroke="#9d4edd" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M44 64 C44 48 60 48 64 64 C68 80 84 80 84 64 C84 48 68 48 64 64 C60 80 44 80 44 64 Z" fill="none" stroke="#ff2a6d" stroke-width="1.6" stroke-dasharray="6 5"/>
+      <circle cx="44" cy="64" r="3.5" fill="#00e5ff"/>
+      <circle cx="84" cy="64" r="3.5" fill="#00e5ff"/>
+    
+  </g>
+</svg>
