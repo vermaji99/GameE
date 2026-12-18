@@ -19,9 +19,9 @@ export function App() {
   const refreshSaveData = useGameStore((s) => s.refreshSaveData);
   const preferredOrientation = useGameStore((s) => s.saveData.settings.preferredOrientation);
   const tutorialOpen = useGameStore((s) => s.tutorialOpen);
-  const tutorialSeen = useGameStore((s) => s.saveData.settings.tutorialSeen);
-  const showTutorial =
-    screen === 'MAIN_MENU' && (tutorialOpen || !tutorialSeen);
+  // The guide only opens when the player explicitly asks for it (menu "How To Play"),
+  // so a fresh visit is never blocked by an instruction popup.
+  const showTutorial = screen === 'MAIN_MENU' && tutorialOpen;
 
   const isGameplay = screen === 'PLAYING' || screen === 'PAUSED';
 

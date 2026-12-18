@@ -31,14 +31,14 @@ export function GameHud() {
   const { hud, pauseGame, saveData, setScreen } = useGameStore();
   const engine = getGameEngine();
 
-  const [banner, setBanner] = useState<{ objective: string; tip: string } | null>(null);
+  const [banner, setBanner] = useState<string | null>(null);
 
-  // Show a short "objective + tip" banner whenever a new sector/wave starts.
+  // Show the objective briefly whenever a new sector/wave starts.
   useEffect(() => {
     if (!hud) return;
     const level = levelManager.getLevel(hud.mode, hud.levelId);
     const guide = getLevelGuide(level, hud.mode);
-    setBanner({ objective: guide.objective, tip: guide.tip });
+    setBanner(guide.objective);
     const timer = setTimeout(() => setBanner(null), 5000);
     return () => clearTimeout(timer);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -322,10 +322,7 @@ export function GameHud() {
         {banner && (
           <div className="hud-objective-banner glass-panel">
             <div className="objective-banner-goal">
-              <Crosshair size={14} /> {banner.objective}
-            </div>
-            <div className="objective-banner-tip">
-              <Sparkles size={13} /> TIP: {banner.tip}
+              <Crosshair size={14} /> {banner}
             </div>
           </div>
         )}

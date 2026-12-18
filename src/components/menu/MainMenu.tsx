@@ -94,9 +94,6 @@ export function MainMenu() {
             className="chrome-divider hero-divider"
             aria-hidden
           />
-          <p className="hero-instructions">
-            Move your paddle, keep the ball in play, and smash every glowing brick.
-          </p>
           <div className="loadout-pills">
             <span data-tip="Your equipped ball">
               <Zap size={14} /> {BALL_CONFIGS[saveData.selectedBall].name}
@@ -159,7 +156,6 @@ export function MainMenu() {
           >
             <UserRound size={22} />
             <span>Pilot Profile</span>
-            <small>Level, stats &amp; identity</small>
           </button>
 
           <button
@@ -169,7 +165,6 @@ export function MainMenu() {
           >
             <Gamepad2 size={22} />
             <span>Game Modes</span>
-            <small>3 core modes</small>
           </button>
 
           <button
@@ -179,7 +174,6 @@ export function MainMenu() {
           >
             <Zap size={22} />
             <span>Balls</span>
-            <small>{saveData.unlockedBalls.length}/12 Unlocked</small>
           </button>
 
           <button
@@ -189,7 +183,6 @@ export function MainMenu() {
           >
             <Shield size={22} />
             <span>Paddles</span>
-            <small>{saveData.unlockedPaddles.length}/9 Unlocked</small>
           </button>
 
           <button
@@ -199,7 +192,6 @@ export function MainMenu() {
           >
             <Package size={22} />
             <span>Power-Ups</span>
-            <small>14 types explained</small>
           </button>
 
           <button
@@ -209,7 +201,6 @@ export function MainMenu() {
           >
             <ShoppingBag size={22} />
             <span>Shop</span>
-            <small>Upgrades</small>
           </button>
 
           <button
@@ -219,7 +210,6 @@ export function MainMenu() {
           >
             <Award size={22} />
             <span>Achievements</span>
-            <small>{saveData.achievementsUnlocked.length}/8 Unlocked</small>
           </button>
 
           <button
@@ -229,7 +219,6 @@ export function MainMenu() {
           >
             <Trophy size={22} />
             <span>Leaderboard</span>
-            <small>Best: {saveData.stats.highestScore.toLocaleString()}</small>
           </button>
 
           <button
@@ -239,7 +228,6 @@ export function MainMenu() {
           >
             <GraduationCap size={22} />
             <span>How To Play</span>
-            <small>Replay the guide</small>
           </button>
 
           <button
@@ -249,7 +237,6 @@ export function MainMenu() {
           >
             <Settings size={22} />
             <span>Settings</span>
-            <small>Audio &amp; {saveData.settings.quality}</small>
           </button>
         </div>
       </div>

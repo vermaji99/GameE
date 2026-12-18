@@ -232,7 +232,6 @@ export function LevelSelect() {
               ))}
             </div>
           )}
-          <div className="level-tip">{guide.tip}</div>
         </div>
 
         <button
