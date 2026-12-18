@@ -1229,20 +1229,9 @@ button:disabled {
   transform: translateY(-1px);
 }
 
-/* Side panels */
+/* Side panels — hidden so the brick wall stays fully visible during play */
 .hud-side-panel {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 132px;
-  padding: 10px 9px;
-  border-radius: 15px;
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
-  pointer-events: auto;
-  max-height: 64vh;
-  overflow-y: auto;
+  display: none;
 }
 
 .hud-left-panel {
