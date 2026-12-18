@@ -1951,9 +1951,11 @@ button:disabled {
 }
 
 @media (max-width: 720px) {
+  /* On phones the menu scrolls, so the sign sits in the flow instead of overlapping cards. */
   .dev-sign {
-    left: 12px;
-    bottom: 10px;
+    position: static;
+    align-self: center;
+    margin: 14px auto 0;
     padding: 5px 12px 5px 5px;
   }
 
@@ -2585,7 +2587,8 @@ button:disabled {
 
 /* ---------- Screen Cinematic Backdrops ---------- */
 .menu-backdrop {
-  position: relative;
+  position: absolute;
+  inset: 0;
   isolation: isolate;
   background:
     linear-gradient(180deg, rgba(4, 7, 18, 0.56) 0%, rgba(4, 7, 18, 0.84) 65%, rgba(3, 5, 14, 0.94) 100%),
@@ -2609,7 +2612,8 @@ button:disabled {
 }
 
 .panel-backdrop {
-  position: relative;
+  position: absolute;
+  inset: 0;
   isolation: isolate;
   background:
     linear-gradient(180deg, rgba(4, 8, 20, 0.72) 0%, rgba(4, 7, 18, 0.9) 100%),
