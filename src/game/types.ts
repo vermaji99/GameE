@@ -484,6 +484,8 @@ export interface HudSnapshot {
   coinsEarned: number;
   starsEarned: number;
   statusMessage: string | null;
+  /** Briefly set to the last collected power-up so the HUD can show a small icon sign. */
+  pickupSign: PowerUpTypeId | null;
   paddleX: number;
   paddleWidth: number;
   hasStuckBall: boolean;

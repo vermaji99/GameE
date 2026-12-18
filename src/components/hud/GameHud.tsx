@@ -367,6 +367,15 @@ export function GameHud() {
           {hud.statusMessage && <div className="status-toast glass-panel">{hud.statusMessage}</div>}
         </div>
 
+        {hud.pickupSign && (
+          <div
+            className="pickup-sign"
+            style={{ ['--pu-color' as string]: POWERUP_CONFIGS[hud.pickupSign].color }}
+          >
+            {POWERUP_ICONS[hud.pickupSign]}
+          </div>
+        )}
+
         {activeBuffBadges.length > 0 && (
           <div className="active-buffs-row">
             {activeBuffBadges.map((b) => (

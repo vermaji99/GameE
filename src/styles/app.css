@@ -817,6 +817,38 @@ button:disabled {
   letter-spacing: 0.05em;
 }
 
+/* Small icon-only sign shown briefly when a power-up is collected */
+.pickup-sign {
+  pointer-events: none;
+  align-self: center;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #ffffff;
+  background: radial-gradient(circle at 50% 34%, rgba(8, 14, 32, 0.5), rgba(8, 14, 32, 0.86));
+  border: 2px solid var(--pu-color, var(--cyan));
+  box-shadow: 0 0 16px var(--pu-color, var(--cyan));
+  animation: pickup-sign-pop 0.36s ease-out;
+}
+
+@keyframes pickup-sign-pop {
+  0% {
+    transform: scale(0.4);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.12);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
 .launch-prompt {
   pointer-events: auto;
   align-self: center;

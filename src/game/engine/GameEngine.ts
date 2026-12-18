@@ -107,6 +107,9 @@ export class GameEngine {
 
   private statusMessage: string | null = null;
   private statusMessageTimer = 0;
+  /** Latest collected power-up, shown as a small icon sign instead of a text banner. */
+  private pickupSign: PowerUpTypeId | null = null;
+  private pickupSignTimer = 0;
   private survivalAdvanceTimer = 0;
   private nextEntityId = 1;
   private hudEmitAccum = 0;
@@ -417,6 +420,13 @@ export class GameEngine {
       this.statusMessageTimer -= dt;
       if (this.statusMessageTimer <= 0) {
         this.statusMessage = null;
+      }
+    }
+
+    if (this.pickupSignTimer > 0) {
+      this.pickupSignTimer -= dt;
+      if (this.pickupSignTimer <= 0) {
+        this.pickupSign = null;
       }
     }
 
@@ -1368,7 +1378,9 @@ export class GameEngine {
     this.scoreManager.powerUpsCollected += 1;
     audioManager.play('powerup');
     const cfg = POWERUP_CONFIGS[type];
-    this.setStatusMessage(`POWER-UP: ${cfg.name.toUpperCase()}`, 1.7);
+    // Show only a small icon sign on pickup — no distracting text banner.
+    this.pickupSign = type;
+    this.pickupSignTimer = 1.6;
     const b = this.powerUps.buffs;
     const save = saveManager.getData();
 
@@ -1602,6 +1614,7 @@ export class GameEngine {
       coinsEarned: Math.round(this.scoreManager.score / 85),
       starsEarned: this.scoreManager.computeStars(this.lives, this.maxLives),
       statusMessage: this.statusMessage,
+      pickupSign: this.pickupSign,
       paddleX: this.paddle.x,
       paddleWidth: this.paddle.width,
       hasStuckBall: this.balls.balls.some((b) => b.stuckToPaddle),
