@@ -35,7 +35,21 @@ export function App() {
       audioManager.init();
     };
     window.addEventListener('pointerdown', unlockAudio, { once: true });
-    return () => window.removeEventListener('pointerdown', unlockAudio);
+
+    // Safety net: flush the device save when the tab is hidden or closed so a
+    // returning player always resumes from their unlocked sector.
+    const flushSave = () => saveManager.save();
+    const onVisibility = () => {
+      if (document.visibilityState === 'hidden') flushSave();
+    };
+    window.addEventListener('pagehide', flushSave);
+    document.addEventListener('visibilitychange', onVisibility);
+
+    return () => {
+      window.removeEventListener('pointerdown', unlockAudio);
+      window.removeEventListener('pagehide', flushSave);
+      document.removeEventListener('visibilitychange', onVisibility);
+    };
   }, [refreshSaveData]);
 
   return (

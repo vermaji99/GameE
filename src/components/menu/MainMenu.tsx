@@ -51,6 +51,11 @@ export function MainMenu() {
   const xpPct = Math.min(100, Math.round((saveData.xp / nextXp) * 100));
   const difficulty = DIFFICULTY_CONFIGS[saveData.settings.difficulty];
 
+  // Progress is saved on this device — so a returning player can resume straight
+  // into the highest sector they had unlocked instead of starting over.
+  const hasProgress = saveData.unlockedLevels > 1;
+  const resumeSector = String(saveData.unlockedLevels).padStart(2, '0');
+
   return (
     <div className="ui-overlay menu-backdrop">
       <div className="top-status-bar">
@@ -105,23 +110,47 @@ export function MainMenu() {
         </div>
 
         <div className="primary-cta-row">
-          <button
-            className="btn-primary-neon"
-            onClick={() => setScreen('LEVEL_SELECT')}
-            data-tip="Choose any unlocked sector to play"
-          >
-            <Play size={20} />
-            <span>PLAY CAMPAIGN</span>
-          </button>
+          {hasProgress ? (
+            <>
+              <button
+                className="btn-primary-neon"
+                onClick={() => void startRun('story', saveData.unlockedLevels)}
+                data-tip={`Resume your saved progress at Sector ${saveData.unlockedLevels}`}
+              >
+                <Flame size={20} />
+                <span>CONTINUE — SECTOR {resumeSector}</span>
+              </button>
 
-          <button
-            className="btn-accent-neon"
-            onClick={() => void startRun('story', saveData.unlockedLevels)}
-            data-tip={`Jump straight into Sector ${saveData.unlockedLevels}`}
-          >
-            <Flame size={20} />
-            <span>QUICK PLAY — SECTOR {String(saveData.unlockedLevels).padStart(2, '0')}</span>
-          </button>
+              <button
+                className="btn-accent-neon"
+                onClick={() => setScreen('LEVEL_SELECT')}
+                data-tip="Replay any cleared sector or pick another"
+              >
+                <Play size={20} />
+                <span>SECTOR MAP</span>
+              </button>
+            </>
+          ) : (
+            <>
+              <button
+                className="btn-primary-neon"
+                onClick={() => setScreen('LEVEL_SELECT')}
+                data-tip="Choose any unlocked sector to play"
+              >
+                <Play size={20} />
+                <span>PLAY CAMPAIGN</span>
+              </button>
+
+              <button
+                className="btn-accent-neon"
+                onClick={() => void startRun('story', 1)}
+                data-tip="Jump straight into Sector 01"
+              >
+                <Flame size={20} />
+                <span>START SECTOR 01</span>
+              </button>
+            </>
+          )}
         </div>
 
         <div className="difficulty-row" data-tip={difficulty.description}>
